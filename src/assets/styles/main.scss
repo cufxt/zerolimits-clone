@@ -1,0 +1,11 @@
+@use "./reset";
+@use "./variables";
+@use "./transitions";
+@use "./fonts";
+
+body {
+  font-family: Gilroy, Helvetica, Arial, sans-serif;
+  color: #fff;
+  user-select: none;
+  font-size: v(13);
+}

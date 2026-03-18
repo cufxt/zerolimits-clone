@@ -1,0 +1,19 @@
+// z-index
+:root {
+  --z-bg: -1;
+  --z-default: 0;
+  --z-base: 1;
+  --z-footer: 9;
+  --z-loader: 10;
+}
+
+// colors
+:root {
+  --c-shadow-1: #99ff88b3;
+  --c-shadow-2: #9f8;
+}
+
+// transitions
+:root {
+  --ease-out: cubic-bezier(0.19, 1, 0.22, 1);
+}
